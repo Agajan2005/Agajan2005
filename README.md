@@ -60,5 +60,4 @@
 ### 📫 Контакты
 
 - **GitHub:** [github.com/Agajan2005](https://github.com/Agajan2005)
-- **Telegram:** [@твой_ник](https://t.me/твой_ник) *(замени на свой)*
-- **Email:** `твой_email@example.com` *(замени на свой)*
+- **Email:** `agadjangarlyev@gmail.com` *(замени на свой)*
