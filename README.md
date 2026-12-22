@@ -62,4 +62,5 @@
 ### 📫 Контакты
 
 - **GitHub:** [github.com/Agajan2005](https://github.com/Agajan2005)
+- **Telegram:** [@agamdjey](https://t.me/agamdjey)
 - **Email:** `agadjangarlyev@gmail.com`
