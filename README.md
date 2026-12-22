@@ -3,7 +3,6 @@
 # Привет! Я Агаджан Гарлыев 👋
 ### Android-разработчик (Kotlin / Java) | Студент БГУ
 
-![Profile Views](https://komarev.com/ghpvc/?username=Agajan2005&label=Profile+views&color=0e75b6&style=flat)
 
 </div>
 
