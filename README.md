@@ -36,7 +36,12 @@
 - **Инструменты:** Git, GitHub, Docker, Markdown
 
 ---
+### 🎓 Дипломная и курсовая работы
 
+- **[SmartFinance](https://github.com/Agajan2005/SmartFinance)** — **дипломная работа** (4 курс, декабрь 2026): приложение для учёта и управления личными финансами.
+- **[Kursowoy_project (MyNotesApp)](https://github.com/Agajan2005/Kursowoy_project)** — **курсовая работа** (3 курс, май 2026): Android-приложение для заметок.
+
+---
 ### 📚 Учебные проекты и лабораторные работы
 
 - **[Kursowoy_project (MyNotesApp)](https://github.com/Agajan2005/Kursowoy_project)** — курсовая работа: Android-приложение для заметок.
